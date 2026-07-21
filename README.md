@@ -29,4 +29,4 @@ I build the data layer, lifecycle programs, and reporting that revenue teams run
 
 ---
 
-*Open to RevOps Engineer / GTM Engineer roles.* &nbsp;·&nbsp; 📫 **your-email@example.com**
+*Open to RevOps Engineer / GTM Engineer roles.* &nbsp;·&nbsp; 📫 **chris.burkhardt@live.com**
