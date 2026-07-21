@@ -4,7 +4,7 @@
 
 I build the data layer, lifecycle programs, and reporting that revenue teams run on — end to end, engineering-first. Most recently I built a **full go-to-market data stack solo in ~2 months**, driving **Claude Opus agentically** to ship at a pace a one-person team normally can't.
 
-📊 **Portfolio case study →** https://claude.ai/code/artifact/1e73c957-5fd3-4e69-a610-0faa1dbed739
+📊 **Portfolio case study →** https://cjburkha.github.io
 
 ---
 
